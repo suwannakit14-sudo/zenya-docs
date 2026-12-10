@@ -1,46 +1,34 @@
 <!doctype html>
 <html lang="th">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090f">
-  <meta name="description" content="ZENYA Docs — คลังความรู้ด้าน Linux, VPS, Networking และ Web Development">
-  <title>ZENYA Docs — Knowledge Base</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090f">
+<meta name="description" content="ZENYA Docs — คลังความรู้ด้าน Web Development, Linux, VPS, Networking, Database และ Cybersecurity">
+<meta property="og:title" content="ZENYA Docs — Knowledge Without Limits">
+<meta property="og:description" content="คลังความรู้ด้านเทคโนโลยี เรียนรู้ตั้งแต่พื้นฐานจนถึงการใช้งานจริง">
+<title>ZENYA Docs — Knowledge Without Limits</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <button class="icon-btn mobile-menu" id="menuToggle" aria-label="เปิดเมนู">☰</button>
-    <a class="brand" href="#" aria-label="ZENYA Docs home"><span class="brand-mark">Z</span><span>ZENYA<span class="brand-light">DOCS</span></span></a>
-    <div class="top-actions">
-      <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาคู่มือ / Search docs..." autocomplete="off"><kbd>⌘ K</kbd></label>
-      <button class="small-btn" id="langToggle" aria-label="เปลี่ยนภาษา">TH / EN</button>
-      <button class="icon-btn" id="themeToggle" aria-label="เปลี่ยนธีม">☼</button>
-      <a class="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-    </div>
-  </header>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="side-label" data-th="เริ่มต้น" data-en="GET STARTED">เริ่มต้น</div>
-      <button class="nav-item active" data-page="home"><span>⌂</span><span data-th="หน้าหลัก" data-en="Overview">หน้าหลัก</span></button>
-      <button class="nav-item" data-page="all"><span>▤</span><span data-th="บทความทั้งหมด" data-en="All articles">บทความทั้งหมด</span><span class="nav-count" id="articleCount">0</span></button>
-      <div class="side-label side-label-spaced" data-th="หมวดหมู่" data-en="CATEGORIES">หมวดหมู่</div>
-      <nav id="categoryNav"></nav>
-      <div class="sidebar-bottom">
-        <div class="help-card"><span class="help-icon">✦</span><strong data-th="เรียนรู้ไปด้วยกัน" data-en="Learn together">เรียนรู้ไปด้วยกัน</strong><p data-th="คู่มือที่เข้าใจง่าย สำหรับคนที่อยากสร้างสิ่งใหม่" data-en="Clear guides for people who want to build things.">คู่มือที่เข้าใจง่าย สำหรับคนที่อยากสร้างสิ่งใหม่</p><a href="https://github.com/" target="_blank" rel="noreferrer" data-th="มีส่วนร่วมกับเรา ↗" data-en="Contribute ↗">มีส่วนร่วมกับเรา ↗</a></div>
-        <div class="side-foot">ZENYA DOCS <span>v1.0.0</span></div>
-      </div>
-    </aside>
-    <main class="main-content">
-      <div class="mobile-overlay" id="mobileOverlay"></div>
-      <section id="view" aria-live="polite"></section>
-      <footer class="footer"><span>© <span id="year"></span> ZENYA Docs</span><span data-th="สร้างเพื่อแบ่งปันความรู้" data-en="Built to share knowledge">สร้างเพื่อแบ่งปันความรู้</span></footer>
-    </main>
-  </div>
-  <div class="search-results" id="searchResults" hidden></div>
-  <script src="assets/articles.js"></script>
-  <script src="assets/app.js"></script>
-</body>
-</html>
+<header class="topbar">
+<button class="icon-btn mobile-menu" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+<a class="brand" href="#" aria-label="ZENYA Docs"><span class="brand-mark">Z</span><span>ZENYA <span class="brand-light">DOCS</span></span></a>
+<div class="top-actions">
+<label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาความรู้ / Search..." autocomplete="off"><kbd>Ctrl K</kbd></label>
+<button class="small-btn" id="langToggle">TH / EN</button><button class="icon-btn" id="themeToggle" aria-label="เปลี่ยนธีม">☼</button>
+<a class="github-link" href="https://github.com/suwannakit14-sudo/zenya-docs" target="_blank" rel="noopener">GitHub ↗</a>
+</div></header>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<div class="side-label" data-th="เริ่มต้น" data-en="GET STARTED">เริ่มต้น</div>
+<button class="nav-item active" data-page="home"><span>⌂</span><span data-th="หน้าหลัก" data-en="Overview">หน้าหลัก</span></button>
+<button class="nav-item" data-page="all"><span>▤</span><span data-th="บทความทั้งหมด" data-en="All articles">บทความทั้งหมด</span><span class="nav-count" id="articleCount">0</span></button>
+<button class="nav-item" data-page="saved"><span>☆</span><span data-th="บทความที่บันทึก" data-en="Bookmarks">บทความที่บันทึก</span></button>
+<div class="side-label side-label-spaced" data-th="หมวดหมู่" data-en="CATEGORIES">หมวดหมู่</div><nav id="categoryNav"></nav>
+<div class="sidebar-bottom"><div class="help-card"><strong data-th="เรียนรู้ไปด้วยกัน" data-en="Learn together">เรียนรู้ไปด้วยกัน</strong><p data-th="ความรู้ที่เป็นระบบ เริ่มจากพื้นฐานและต่อยอดได้จริง" data-en="Structured knowledge from fundamentals to practice.">ความรู้ที่เป็นระบบ เริ่มจากพื้นฐานและต่อยอดได้จริง</p><a href="https://github.com/suwannakit14-sudo/zenya-docs" target="_blank" rel="noopener">Repository ↗</a></div><div class="side-foot">ZENYA DOCS <span>v2.0.0</span></div></div>
+</aside>
+<main class="main-content"><div class="mobile-overlay" id="mobileOverlay"></div><section id="view" aria-live="polite"></section><footer class="footer"><span>© <span id="year"></span> ZENYA Docs</span><span data-th="สร้างเพื่อแบ่งปันความรู้" data-en="Built to share knowledge">สร้างเพื่อแบ่งปันความรู้</span></footer></main>
+</div><div class="search-results" id="searchResults" hidden></div>
+<script src="assets/articles.js"></script><script src="assets/app.js"></script>
+</body></html>
